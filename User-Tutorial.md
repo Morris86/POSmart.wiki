@@ -59,7 +59,7 @@ Step 2: View the current order
 - Add or update items
 - Continue the checkout process
 
-![TableStatusGif](uploads/c8b471d5ef3e09ed3f66c10a215f99bb/TableStatusGif.gif){width=866 height=600}
+<img alt="TableStatusGif" src="https://github.com/user-attachments/assets/55407ab4-0dd0-43ea-b0a5-fc33447771ce" />
 
 #### Customize Table Layout
 POSmart allows you to customize your table layout to match your real restaurant setup.
@@ -78,9 +78,9 @@ Step 2: Adjust tables
 
 Step 3: Click "Save" to save the table layout
 
-![TableLayoutGif](uploads/5742c0ace4f3f14d99c8ae93a8dfc5b8/TableLayoutGif.gif){width=866 height=600}
+<img alt="TableLayoutGif" src="https://github.com/user-attachments/assets/35bc53c8-5076-4c20-bc96-83f5ab8803a4" />
 
-![AddTableGif](uploads/6384cd3badba5b8ce652e57c68bb7415/AddTableGif.gif){width=866 height=600}
+<img alt="AddTableGif" src="https://github.com/user-attachments/assets/d51f524a-a3be-4fd0-a88b-e510383d0d95" />
 
 #### Menu Management
 Menu items are organized by categories. Users can quickly search or browse items and add them to the order. Customizations such as options or add-ons can be selected before confirming the item.
