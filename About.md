@@ -34,7 +34,7 @@ APIs: Stripe SDK
 ### App screenshots
 
 #### Sign-in
-<img width="2388" height="1606" alt="1" src="https://github.com/user-attachments/assets/fd4fc866-430c-408a-beed-26d4a2db4258" />
+<img src="https://github.com/user-attachments/assets/fd4fc866-430c-408a-beed-26d4a2db4258" />
 
 ----------------------------------------------------------------------------
 
