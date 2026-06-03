@@ -35,7 +35,7 @@ I've primarily worked as POSmarts Database engineer. Setting up the database and
 Outside of school I am a big athlete. I love going to the gym and lifting, I love hiking the beautiful mountains in Utah. I play ultimate frisbee with the U's men's team and have joined a lot of sports clubs to play Basketball, Volleyball, Pickleball even some Gymnastics and dancing. I also enjoy reading and spend a lot of time with my friends and family. 
 
 Email: Gundersenjoshua@gmail.com
-LinkedIn: www.linkedin.com/in/joshua-gundersen-823352325
+Linkin: linkedin.com/in/joshua-gundersen-823352325
 -------------------------------------------------------------------------------------
 
 ### Henry Zheng
