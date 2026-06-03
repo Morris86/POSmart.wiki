@@ -3,6 +3,6 @@
 
 
 - [About](https://github.com/Morris86/POSmart/wiki/About)
-- [Team Member](https://capstone.cs.utah.edu/groups/posmart/-/wikis/team-member)
+- [Team Member](https://github.com/Morris86/POSmart/wiki/Team-Member)
 - [User Tutorial](https://capstone.cs.utah.edu/groups/posmart/-/wikis/user-tutorial)
 - [Design Document](https://capstone.cs.utah.edu/groups/posmart/-/wikis/Design-Document)
