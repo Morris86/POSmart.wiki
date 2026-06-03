@@ -129,7 +129,7 @@ Step 4: Preview Changes
 - See updates in real time as you make changes
 - No need to save and reload — everything updates instantly
 
-![ThemeCustomizationGif](uploads/fada5b19f5e01e5e62c7db656ef158b5/ThemeCustomizationGif.gif){width=866 height=600}
+<img alt="ThemeCustomizationGif" src="https://github.com/user-attachments/assets/9a7ddb4d-a37b-4956-ae19-2205a8d7b507" />
 
 #### Checkout and Payment
 Once an order is complete, users can proceed to checkout. Payments can be processed through the integrated system, including options for tipping and receipt generation.
