@@ -157,4 +157,4 @@ Step 5: Refund if needed
 
 ![PaymentProcessingGif](uploads/28c0a7bfcce610c3e4ad43da0fb7affc/PaymentProcessingGif.gif){width=866 height=600}
 
-![RefundGif](uploads/e1198e35c1c807bb625f4b111384fd4c/RefundGif.gif){width=866 height=600}
+<img alt="RefundGif" src="https://github.com/user-attachments/assets/ededc9d2-157a-42cf-9b3c-b78075926fa6" />
