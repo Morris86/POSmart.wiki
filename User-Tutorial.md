@@ -32,7 +32,7 @@ Step 4: Edit items in the cart if needed, otherwise click "Proceed"
 - Tap Hold Order (optional)
 - Tap Proceed to continue
 
-![CreateOrderGif](uploads/f8f6e21aee0eec882ceb45a5a20bf13c/CreateOrderGif.gif){width=866 height=600}
+<img alt="CreateOrderGif" src="https://github.com/user-attachments/assets/643ca55f-a767-4a2e-82ed-2f21ea9821e4" />
 
 #### View Orders
 The page allows you to view past order history and edit it if needed.
