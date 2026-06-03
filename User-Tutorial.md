@@ -43,9 +43,9 @@ Step 2: You can hide orders if you want.
 - Slide the order from left ot right and click the hide button
 - Adjust the filters so you can see the hidden orders
 
-![ViewOrderGif](uploads/15064be516562b5e03c3b59d5f67f460/ViewOrderGif.gif){width=866 height=600}
+<img alt="ViewOrderGif" src="https://github.com/user-attachments/assets/f3b01797-e953-49ca-8655-59e70e0f5961" />
 
-![HideOrderGif](uploads/20896fe33f00e491572fb4e9db55efc3/HideOrderGif.gif){width=866 height=600}
+<img alt="HideOrderGif" src="https://github.com/user-attachments/assets/45d532c4-8031-46c2-9610-d7a9f472b704" />
 
 #### Table Management
 
