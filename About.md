@@ -34,22 +34,22 @@ APIs: Stripe SDK
 ### App screenshots
 
 #### Sign-in
-![1](uploads/f56dca559c6ebd445b2d8f266a49ed35/1.jpg){width=893 height=600}
+<img width="2388" height="1606" alt="1" src="https://github.com/user-attachments/assets/fd4fc866-430c-408a-beed-26d4a2db4258" />
 
 ----------------------------------------------------------------------------
 
 #### Sign-up
-![2](uploads/18767d697d642dfc1ee4874afb5592a6/2.jpg){width=893 height=600}
+<img width="2387" height="1604" alt="2" src="https://github.com/user-attachments/assets/95d8d897-235d-40c4-bad6-b729a586b1b8" />
 
 ----------------------------------------------------------------------------
 
 #### Main menu
-![3](uploads/8a0891f2d97669a10057fc7d72c22dfd/3.jpg){width=888 height=600}
+<img width="2388" height="1615" alt="3" src="https://github.com/user-attachments/assets/d4be8a22-dbec-4acb-a886-962d442139cb" />
 
 ----------------------------------------------------------------------------
 
 #### Order history
-![5](uploads/fafe014645c29a19e1193c2e35158dcc/5.jpg){width=887 height=600}
+<img width="2388" height="1609" alt="4" src="https://github.com/user-attachments/assets/829e0c61-30cd-4cfe-9a5b-f206a90e49e6" />
 
 ----------------------------------------------------------------------------
 
