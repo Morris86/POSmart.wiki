@@ -11,3 +11,5 @@ POSmart focuses heavily on user experience. The interface is designed to be clea
 From a technical perspective, POSmart is built using modern technologies including React Native with TypeScript for the frontend and a Node.js/Express backend with PostgreSQL. This allows the system to be scalable, cross-platform, and easy to maintain.
 
 Overall, POSmart provides a practical and accessible solution for restaurants that want powerful POS functionality without the cost and complexity of traditional systems.
+
+- [Design_Doc.pdf](https://github.com/user-attachments/files/28572935/Design_Doc.pdf)
