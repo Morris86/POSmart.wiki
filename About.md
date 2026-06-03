@@ -54,30 +54,31 @@ APIs: Stripe SDK
 ----------------------------------------------------------------------------
 
 #### Table status
-![4](uploads/a7023a83ad7644b7a1e85ab3e0e8bc17/4.jpg){width=891 height=600}
+<img width="2388" height="1616" alt="5" src="https://github.com/user-attachments/assets/015a07df-5325-45eb-a7b2-10456862b1a9" />
 
 ----------------------------------------------------------------------------
 
 #### Settings page
-![6](uploads/5bc959dc73a9ddb33f080d291134533a/6.jpg){width=887 height=600}
+<img width="2388" height="1616" alt="6" src="https://github.com/user-attachments/assets/74ce96de-629f-42bf-a067-6933676cfdd5" />
 
 ----------------------------------------------------------------------------
 
 #### Menu management
-![7](uploads/25b698b48e6cd85445619f3b0ab0de5a/7.png){width=888 height=600}
+<img width="2388" height="1615" alt="7" src="https://github.com/user-attachments/assets/2286cbc8-fde2-427d-80f7-608376b7554c" />
 
 ----------------------------------------------------------------------------
 
 #### Item creation page
-![8](uploads/dffc7403d5e4b890732da56e1dfc3230/8.png){width=888 height=600}
+<img width="2388" height="1615" alt="8" src="https://github.com/user-attachments/assets/122621ec-3de5-4378-92bc-0205b83e3bd6" />
 
 ----------------------------------------------------------------------------
 
 #### Table layout editor
-![10](uploads/bac66bca620aa39ee9ae81aec0cabfb4/10.png){width=888 height=600}
-![9](uploads/017c2cbcb2e5a3a4da7e5038d4d83bdd/9.png){width=885 height=600}
+<img width="2388" height="1615" alt="10" src="https://github.com/user-attachments/assets/3b291ab9-9abf-4b81-8ee7-9e7c31844741" />
+<img width="2388" height="1619" alt="9" src="https://github.com/user-attachments/assets/0e372521-241d-497c-801a-bf36447ad3ba" />
+
 
 ----------------------------------------------------------------------------
 
 #### Theme editor
-![11](uploads/a186ce767c3cec12389a6c82dd6d42b7/11.png){width=887 height=600}
+<img width="2388" height="1616" alt="11" src="https://github.com/user-attachments/assets/9e7de78f-1505-4780-a775-0969056e7154" />
