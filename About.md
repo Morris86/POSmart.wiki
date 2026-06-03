@@ -39,46 +39,46 @@ APIs: Stripe SDK
 ----------------------------------------------------------------------------
 
 #### Sign-up
-<img width="2387" height="1604" alt="2" src="https://github.com/user-attachments/assets/95d8d897-235d-40c4-bad6-b729a586b1b8" />
+<img src="https://github.com/user-attachments/assets/95d8d897-235d-40c4-bad6-b729a586b1b8" />
 
 ----------------------------------------------------------------------------
 
 #### Main menu
-<img width="2388" height="1615" alt="3" src="https://github.com/user-attachments/assets/d4be8a22-dbec-4acb-a886-962d442139cb" />
+<img src="https://github.com/user-attachments/assets/d4be8a22-dbec-4acb-a886-962d442139cb" />
 
 ----------------------------------------------------------------------------
 
 #### Order history
-<img width="2388" height="1609" alt="4" src="https://github.com/user-attachments/assets/829e0c61-30cd-4cfe-9a5b-f206a90e49e6" />
+<img src="https://github.com/user-attachments/assets/015a07df-5325-45eb-a7b2-10456862b1a9" />
 
 ----------------------------------------------------------------------------
 
 #### Table status
-<img width="2388" height="1616" alt="5" src="https://github.com/user-attachments/assets/015a07df-5325-45eb-a7b2-10456862b1a9" />
+<img src="https://github.com/user-attachments/assets/829e0c61-30cd-4cfe-9a5b-f206a90e49e6" />
 
 ----------------------------------------------------------------------------
 
 #### Settings page
-<img width="2388" height="1616" alt="6" src="https://github.com/user-attachments/assets/74ce96de-629f-42bf-a067-6933676cfdd5" />
+<img src="https://github.com/user-attachments/assets/74ce96de-629f-42bf-a067-6933676cfdd5" />
 
 ----------------------------------------------------------------------------
 
 #### Menu management
-<img width="2388" height="1615" alt="7" src="https://github.com/user-attachments/assets/2286cbc8-fde2-427d-80f7-608376b7554c" />
+<img src="https://github.com/user-attachments/assets/2286cbc8-fde2-427d-80f7-608376b7554c" />
 
 ----------------------------------------------------------------------------
 
 #### Item creation page
-<img width="2388" height="1615" alt="8" src="https://github.com/user-attachments/assets/122621ec-3de5-4378-92bc-0205b83e3bd6" />
+<img src="https://github.com/user-attachments/assets/122621ec-3de5-4378-92bc-0205b83e3bd6" />
 
 ----------------------------------------------------------------------------
 
 #### Table layout editor
-<img width="2388" height="1615" alt="10" src="https://github.com/user-attachments/assets/3b291ab9-9abf-4b81-8ee7-9e7c31844741" />
-<img width="2388" height="1619" alt="9" src="https://github.com/user-attachments/assets/0e372521-241d-497c-801a-bf36447ad3ba" />
+<img src="https://github.com/user-attachments/assets/3b291ab9-9abf-4b81-8ee7-9e7c31844741" />
+<img src="https://github.com/user-attachments/assets/0e372521-241d-497c-801a-bf36447ad3ba" />
 
 
 ----------------------------------------------------------------------------
 
 #### Theme editor
-<img width="2388" height="1616" alt="11" src="https://github.com/user-attachments/assets/9e7de78f-1505-4780-a775-0969056e7154" />
+<img src="https://github.com/user-attachments/assets/9e7de78f-1505-4780-a775-0969056e7154" />
