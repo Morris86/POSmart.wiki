@@ -13,4 +13,4 @@ From a technical perspective, POSmart is built using modern technologies includi
 Overall, POSmart provides a practical and accessible solution for restaurants that want powerful POS functionality without the cost and complexity of traditional systems.
 
 - [Design_Doc.pdf](https://github.com/user-attachments/files/28572935/Design_Doc.pdf)
----------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------------------
