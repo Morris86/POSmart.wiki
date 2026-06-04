@@ -106,9 +106,10 @@ Step 4: Organize Categories
 Step 5: Add Custom Options
 - Create option groups (e.g., Size, Add-ons)
 - Assign options to items
-👉 Example: Size → Small, Medium, Large; Add-ons → Extra cheese, Bacon
+Example: Size → Small, Medium, Large; Add-ons → Extra cheese, Bacon
 
-![MenuCustomizationGif](uploads/601ba7642cb17aa2210c5bf4dec7439c/MenuCustomizationGif.gif){width=866 height=600}
+<img alt="MenuCustomizationGif- 1" src="https://github.com/user-attachments/assets/83cceb2d-5b90-43df-bffa-4e2123b1f53a" />
+<img alt="MenuCustomizationGif-2" src="https://github.com/user-attachments/assets/25948a6e-b47f-41fd-abd8-77533d5ab979" />
 
 #### Theme Customization
 POSmart allows you to customize the app’s appearance to match your restaurant’s style and helps improve visibility and usability for staff
