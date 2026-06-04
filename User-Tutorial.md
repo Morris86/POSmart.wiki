@@ -155,6 +155,6 @@ Step 5: Refund if needed
 -Go back to the order history page
 -Swipe left on an order and click refund
 
-![PaymentProcessingGif](uploads/28c0a7bfcce610c3e4ad43da0fb7affc/PaymentProcessingGif.gif){width=866 height=600}
+<img alt="PaymentProcessingGif" src="https://github.com/user-attachments/assets/8da63311-d9fa-4403-9147-85c28667452f" />
 
 <img alt="RefundGif" src="https://github.com/user-attachments/assets/ededc9d2-157a-42cf-9b3c-b78075926fa6" />
