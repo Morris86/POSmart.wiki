@@ -4,5 +4,5 @@
 
 - [About](https://github.com/Morris86/POSmart/wiki/About)
 - [Team Member](https://github.com/Morris86/POSmart/wiki/Team-Member)
-- [User Tutorial](https://capstone.cs.utah.edu/groups/posmart/-/wikis/user-tutorial)
+- [User Tutorial](https://github.com/Morris86/POSmart/wiki/User-Tutorial)
 - [Design Document](https://github.com/Morris86/POSmart/wiki/Design-Document)
